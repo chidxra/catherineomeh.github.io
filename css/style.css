@@ -150,7 +150,8 @@ a {
 }
 
 a:hover {
-  color: white;
+  color: #ffffff;
+  text-shadow: 0 0 20px #c1c1c1;
   font-size: 30px;
   list-style: none;
   list-style-type: none;
@@ -162,6 +163,7 @@ a:hover {
 a:active {
   color: white;
   font-size: 30px;
+  text-shadow: 0 0 20px #c1c1c1;
   list-style: none;
   list-style-type: none;
   text-decoration: none;
@@ -529,6 +531,9 @@ footer {
   }
 
   main {
+    padding: 1rem;
+  }
+}
     padding: 1rem;
   }
 }

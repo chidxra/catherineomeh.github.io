@@ -142,7 +142,6 @@ a {
   list-style-type: none;
   text-decoration: none;
   padding: 8px 16px;
-  background-color: rgb(157 157 157 / 30%);
   border-radius: 20px;
   border-width: 2px;
   border-style: outset;
@@ -152,12 +151,11 @@ a {
 
 a:hover {
   color: white;
-  font-size: 32px;
+  font-size: 30px;
   list-style: none;
   list-style-type: none;
   text-decoration: none;
   padding: 8px 16px;
-  background-color: rgb(255 253 253 / 30%);
   border-radius: 20px;
 }
 
@@ -168,7 +166,6 @@ a:active {
   list-style-type: none;
   text-decoration: none;
   padding: 8px 16px;
-  background-color: rgb(255 253 253 / 30%);
   border-radius: 20px;
   border-width: 2px;
   border-style: inset;

@@ -239,16 +239,15 @@ a:active {
   align-items: center;
 }
 
-.foe26-page {
+.foe26-page, .cerise-page, .plant-page{ 
   display: flex;
 }
 
-.cerise-page {
-  display: flex;
-}
-
-.plant-page {
-  display: flex;
+@media  (max-width: 600px) {
+  .foe26-page, .cerise-page, .plant-page {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 .research-questions {
